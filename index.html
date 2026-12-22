@@ -5,29 +5,30 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>القانون — مراجعة الفاينل</title>
 <script>try{var t=localStorage.getItem('law-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){var t='light'}document.documentElement.dataset.theme=t</script>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Great+Vibes&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{box-sizing:border-box}
 :root{
- --bg:#f4f5fc;--card:#ffffff;--soft:#eef0fb;--line:#e1e4f3;--txt:#171a35;--mut:#565c7e;
- --pri:#4f3ff0;--pri2:#8b3fe8;--pritxt:#4130d6;--tint:#eeebff;--acc:#ff6b5e;
- --ok:#0f8a67;--okbg:#e3f7f0;--no:#c72f4e;--nobg:#fdeaee;
- --grad:linear-gradient(120deg,#4f3ff0,#8b3fe8 55%,#d6409f);
- --shadow:0 2px 6px rgba(35,30,110,.05),0 12px 32px rgba(35,30,110,.08);
+ --bg:#f7f3e9;--card:#fffdf8;--soft:#f0e9d8;--line:#e2d6b8;--txt:#14213d;--mut:#5c6279;
+ --pri:#9a7420;--pri2:#c9a24b;--pritxt:#7a5a12;--tint:#f5ecd3;--acc:#8c2f39;--gold:#c9a24b;
+ --ok:#1d6b4f;--okbg:#e4f1e9;--no:#a02f3f;--nobg:#f8e6e8;
+ --grad:linear-gradient(120deg,#0f1b33,#1d3159 55%,#0f1b33);
+ --shadow:0 2px 6px rgba(20,33,61,.06),0 12px 32px rgba(20,33,61,.09);
  color-scheme:light;
 }
 :root[data-theme="dark"]{
- --bg:#0e0f1f;--card:#181a30;--soft:#202340;--line:#2d3157;--txt:#eef0ff;--mut:#a9aed0;
- --pri:#7466ff;--pri2:#a45cf5;--pritxt:#b4adff;--tint:#252352;
- --ok:#5fe0b8;--okbg:#12352f;--no:#ff8fa3;--nobg:#3b1a29;
+ --bg:#0a1122;--card:#121c33;--soft:#1a2744;--line:#33405f;--txt:#f4eedd;--mut:#b4b8c8;
+ --pri:#c9a24b;--pri2:#e8c872;--pritxt:#e8c872;--tint:#2a2a30;
+ --ok:#6fd6ae;--okbg:#12352c;--no:#ff9aa8;--nobg:#3b1a24;
  --shadow:0 12px 32px rgba(0,0,0,.35);color-scheme:dark;
 }
 html,body{margin:0;padding:0}html{-webkit-text-size-adjust:100%}
 body{background:var(--bg);color:var(--txt);font:16px/1.85 "SF Arabic","Geeza Pro",-apple-system,"Segoe UI",Tahoma,"Noto Naskh Arabic",sans-serif;min-height:100vh;overflow-x:hidden;transition:background .3s,color .3s}
 .blobs{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
 .blobs i{position:absolute;width:52vmax;height:52vmax;border-radius:50%;opacity:.16;animation:drift 18s ease-in-out infinite alternate}
-.blobs i:nth-child(1){background:radial-gradient(circle,#6d5cff,transparent 65%);top:-20vmax;right:-14vmax}
-.blobs i:nth-child(2){background:radial-gradient(circle,#ff6b5e,transparent 65%);bottom:-26vmax;left:-18vmax;animation-delay:-6s}
-.blobs i:nth-child(3){background:radial-gradient(circle,#19c2a6,transparent 65%);top:30%;left:30%;opacity:.09;animation-delay:-11s}
+.blobs i:nth-child(1){background:radial-gradient(circle,#c9a24b,transparent 65%);top:-20vmax;right:-14vmax}
+.blobs i:nth-child(2){background:radial-gradient(circle,#1d3159,transparent 65%);bottom:-26vmax;left:-18vmax;animation-delay:-6s}
+.blobs i:nth-child(3){background:radial-gradient(circle,#8c2f39,transparent 65%);top:30%;left:30%;opacity:.09;animation-delay:-11s}
 @keyframes drift{to{transform:translate(7vmax,5vmax) scale(1.15)}}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
 a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
@@ -50,7 +51,7 @@ button:focus-visible,a:focus-visible,textarea:focus-visible,input:focus-visible{
 @keyframes rise{from{opacity:0;transform:translateY(18px)}}
 .still .screen,.still .screen *{animation:none!important}
 
-.hero{position:relative;overflow:hidden;margin:18px 0 8px;padding:26px 20px;border-radius:26px;background:var(--grad);background-size:200% 200%;color:#fff;box-shadow:0 18px 44px rgba(90,60,230,.3);animation:flow 10s ease infinite alternate}
+.hero{position:relative;overflow:hidden;margin:18px 0 8px;padding:26px 20px;border-radius:26px;background:var(--grad);background-size:200% 200%;color:#fff;box-shadow:0 18px 44px rgba(15,27,51,.3);animation:flow 10s ease infinite alternate}
 @keyframes flow{to{background-position:100% 100%}}
 .hero::after{content:"⚖";position:absolute;left:-6px;bottom:-34px;font-size:170px;line-height:1;opacity:.14;animation:sway 6s ease-in-out infinite alternate}
 @keyframes sway{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
@@ -60,14 +61,14 @@ button:focus-visible,a:focus-visible,textarea:focus-visible,input:focus-visible{
 .steps{padding:0 20px 0 0}
 .cta-row{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
 .hero .btn{flex:1 1 150px;white-space:nowrap}
-.hero .btn.primary{background:#fff;color:#3b2bd0;border-color:#fff}
+.hero .btn.primary{background:#fff;color:#14213d;border-color:#fff}
 .hero .btn.ghost{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.45);color:#fff}
 .prog{margin-top:18px;font-size:13px}
 .prog .bar{background:rgba(255,255,255,.25);margin:6px 0 0}.prog .bar i{background:#fff}
 
 .btn{display:block;text-align:center;padding:13px 16px;border-radius:15px;font-weight:700;font-size:14.5px;line-height:1.6;border:1px solid transparent;transition:transform .2s,box-shadow .2s,filter .2s}
 .btn:hover{transform:translateY(-2px);filter:brightness(1.04)}.btn:active{transform:scale(.97)}
-.btn.primary{background:var(--grad);color:#fff;box-shadow:0 8px 20px rgba(90,60,230,.28)}
+.btn.primary{background:var(--grad);color:#fff;box-shadow:0 8px 20px rgba(15,27,51,.28)}
 .btn.ghost{background:var(--card);border-color:var(--line)}
 .full{width:100%}
 
@@ -80,9 +81,9 @@ button:focus-visible,a:focus-visible,textarea:focus-visible,input:focus-visible{
 .grid>.note{grid-column:1/-1}
 .lec,.type{--c:var(--pri);display:flex;gap:14px;align-items:center;padding:15px;border-radius:20px;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);transition:transform .25s cubic-bezier(.2,.8,.2,1),border-color .25s,box-shadow .25s}
 .lec{animation:rise .5s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i)*45ms)}
-.lec:hover,.type:hover{transform:translateY(-4px);border-color:var(--c);box-shadow:0 16px 34px rgba(70,50,200,.18)}
+.lec:hover,.type:hover{transform:translateY(-4px);border-color:var(--c);box-shadow:0 16px 34px rgba(120,90,25,.18)}
 .lec:active,.type:active{transform:scale(.98)}
-.lec:nth-child(4n+2){--c:#e5484d}.lec:nth-child(4n+3){--c:#0d9488}.lec:nth-child(4n+4){--c:#c2710c}
+.lec:nth-child(4n+2){--c:#8c2f39}.lec:nth-child(4n+3){--c:#1d5c58}.lec:nth-child(4n+4){--c:#8a6414}
 .lec .n,.type .ic{flex:0 0 46px;height:46px;border-radius:15px;display:grid;place-items:center;font-weight:700;font-size:17px;background:var(--c);color:#fff;transition:transform .3s}
 .lec:hover .n,.type:hover .ic{transform:rotate(-8deg) scale(1.08)}
 .lec .t,.type .t{flex:1;min-width:0}
@@ -109,12 +110,12 @@ th{background:var(--tint);color:var(--pritxt)}td:first-child{font-weight:700;col
 .exam-cta{margin-top:24px;padding:22px 18px;border-radius:22px;background:var(--card);border:2px dashed var(--pri);text-align:center}
 .exam-cta b{display:block;font-size:17px}.exam-cta p{margin:4px 0 14px;color:var(--mut);font-size:14px}
 .exam-cta .btn{animation:pulse 2.2s ease-out infinite}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(109,80,240,.55)}75%,100%{box-shadow:0 0 0 14px rgba(109,80,240,0)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(201,162,75,.55)}75%,100%{box-shadow:0 0 0 14px rgba(201,162,75,0)}}
 .lec-nav{display:flex;gap:10px;margin-top:14px}.lec-nav>*{flex:1}
 .note{font-size:13px;color:var(--mut)}
 
 .type{margin-top:12px;padding:19px 16px}
-.type.mcq{--c:#0d9488}.type.essay{--c:#e5484d}
+.type.mcq{--c:#1d5c58}.type.essay{--c:#8c2f39}
 .badge{font-size:12px;color:var(--ok);background:var(--okbg);border-radius:999px;padding:3px 10px;white-space:nowrap}
 .exbar{position:sticky;top:61px;z-index:10;background:var(--bg);padding:10px 0 8px;font-size:13px;color:var(--mut)}
 .bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;margin-bottom:14px}
@@ -152,7 +153,7 @@ textarea{min-height:120px;resize:vertical;line-height:1.85;margin-bottom:10px}
 .flip-in{display:grid;position:relative;transform-style:preserve-3d;transition:transform .65s cubic-bezier(.35,1.3,.5,1)}
 .flip.on .flip-in{transform:rotateY(180deg)}
 .face{grid-area:1/1;min-height:310px;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:26px;padding:28px 22px 48px;display:flex;flex-direction:column;justify-content:center;text-align:center}
-.face.q{background:var(--grad);color:#fff;box-shadow:0 18px 40px rgba(90,60,230,.28)}
+.face.q{background:var(--grad);color:#fff;box-shadow:0 18px 40px rgba(15,27,51,.28)}
 .face.a{transform:rotateY(180deg);background:var(--card);border:2px solid var(--ok)}
 .face .k{font-size:12px;opacity:.8;margin-bottom:10px}
 .face .txt{font-size:18px;font-weight:700}.face.a .txt{font-weight:500;font-size:16.5px}
@@ -193,6 +194,34 @@ textarea{min-height:120px;resize:vertical;line-height:1.85;margin-bottom:10px}
 .contact h2{margin:0;font-size:19px}.contact p{margin:6px 0 16px;color:var(--mut);font-size:14px}
 .btn.wa{display:flex;align-items:center;justify-content:center;gap:10px;max-width:340px;margin:0 auto;background:#0b7a55;color:#fff;box-shadow:0 8px 20px rgba(11,122,85,.3)}
 .wa svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}
+
+/* classic theme */
+body{font-family:Tajawal,"Geeza Pro",Tahoma,sans-serif}
+h1,h2,h3,.brand b,.face .txt,.qbox .q{font-family:Amiri,"Noto Naskh Arabic",serif}
+a,button,label,input{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.logo{background:linear-gradient(135deg,#e8c872,#a47c25);color:#14213d;border-radius:50%;animation:glow 3s ease-in-out infinite}
+@keyframes glow{50%{box-shadow:0 0 16px 3px rgba(201,162,75,.6)}}
+.hero{border:1px solid var(--gold);outline:1px solid rgba(201,162,75,.45);outline-offset:-8px;border-radius:14px}
+.hero h1{background:linear-gradient(100deg,#f4eedd 35%,#e8c872 50%,#f4eedd 65%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s linear infinite}
+@keyframes shine{from{background-position:100% 0}to{background-position:-150% 0}}
+.hero p,.hero .cta-row,.hero .prog{animation:rise .6s .15s backwards}
+.hero .cta-row{animation-delay:.3s}.hero .prog{animation-delay:.45s}
+.btn,.lec,.type,.item,.sec,.qbox,.contact{border-radius:14px}
+.btn{position:relative;overflow:hidden}
+.btn.primary{border:1px solid var(--gold)}
+.btn.primary::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 40%,rgba(232,200,114,.45) 50%,transparent 60%);transform:translateX(-100%);animation:sweep 3.5s ease-in-out infinite;pointer-events:none}
+@keyframes sweep{60%,100%{transform:translateX(100%)}}
+.lec{animation-fill-mode:backwards}
+.lec .n,.type .ic,.logo{font-family:Amiri,serif}
+.lec,.type,.contact{border-top:3px solid var(--gold)}
+.bar i{background:linear-gradient(90deg,#a47c25,#e8c872)}
+.tab.on svg{animation:hop .5s}
+@keyframes hop{50%{transform:translateY(-8px) scale(1.25)}}
+.lec:active,.type:active,.btn:active,.tab:active,.chip:active,.mini:active,.opt:not(:disabled):active,.theme:active{transform:scale(.96);transition-duration:.05s}
+@media (hover:none){.btn:hover:not(:active),.lec:hover:not(:active),.type:hover:not(:active),.mini:hover:not(:active){transform:none}}
+.ripple{position:fixed;width:18px;height:18px;margin:-9px;border-radius:50%;border:2px solid var(--gold);pointer-events:none;z-index:70}
+.sign{direction:ltr;margin:4px 0 14px;font:28px/1.6 "Great Vibes",cursive;background:linear-gradient(100deg,var(--pritxt) 35%,#d9b45a 50%,var(--pritxt) 65%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 4s linear infinite}
+@media (prefers-reduced-motion:reduce){.sign,.hero h1{animation:none!important}.btn::after{display:none}}
 </style>
 </head>
 <body>
@@ -218,7 +247,7 @@ const lecNo=l=>LECS.indexOf(l)+1;
 const byNo=n=>LECS[n-1];
 const isDark=()=>document.documentElement.dataset.theme==='dark';
 const hdr=(title,sub)=>{const p=location.hash.slice(1).split('/')[0];
-  const on=p==='cards'?'cards':['exam','exams','quiz'].includes(p)?'exams':'home';
+  const on=p==='cards'?'cards':['exam','exams','quiz','final'].includes(p)?'exams':'home';
   const L=(id,t)=>`<a class="${on===id?'on':''}" href="#${id}">${t}</a>`;
   return `<header class="nav"><div class="nav-in"><a class="logo" href="#home" aria-label="الرئيسية">⚖</a><div class="brand"><b>${title}</b><span>${sub||'مبادئ القانون · مراجعة الفاينل'}</span></div>
   <nav class="links">${L('home','المحاضرات')}${L('exams','الامتحانات')}${L('cards','كاردز')}</nav>
@@ -241,18 +270,19 @@ function lecRows(mode){
   return rows||'<p class="note">مفيش محاضرة فيها الكلمة دي.</p>';
 }
 function progress(){
-  const total=LECS.length*3, done=Object.keys(mem.best).length;
+  const total=LECS.length*3, done=Object.keys(mem.best).filter(k=>k[0]!=='0').length;
   return done?`<div class="prog">خلّصت ${ar(done)} امتحان من ${ar(total)}<div class="bar"><i data-w="${done/total*100}"></i></div></div>`:'';
 }
 function contact(){
   return `<section class="contact" id="contact"><h2>تواصل مع المبرمج</h2><p>عندك سؤال أو لقيت غلطة في الموقع؟ ابعتلي على واتساب.</p>
-    <a class="btn wa" href="https://wa.me/201120285801" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 21l2.1-5.4A8.5 8.5 0 1 1 21 11.5z"/></svg>كلمني على واتساب</a></section>`;
+    <div class="sign">Designed by Mahmoud Leader Group ( D )</div>
+    <button type="button" class="btn wa full" data-wa="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 21l2.1-5.4A8.5 8.5 0 1 1 21 11.5z"/></svg>كلمني على واتساب</button></section>`;
 }
 function viewHome(){
   return hdr('القانون — مراجعة الفاينل','مبادئ القانون')+`<div class="screen">
     <div class="hero"><h1>ذاكر المحاضرة وبعدين امتحن فيها</h1>
       <ol class="steps"><li>اختار المحاضرة من القائمة.</li><li>ذاكرها، وفي آخرها هتلاقي لينك الامتحان.</li><li>اختار نوع الامتحان: صح وغلط، اختيارات، أو مقالي.</li></ol>
-      <div class="cta-row"><a class="btn primary" href="#lec/1">ابدأ المحاضرة ١</a><a class="btn ghost" href="#exams">كل الامتحانات</a></div>${progress()}
+      <div class="cta-row"><a class="btn primary" href="#lec/1">ابدأ المحاضرة ١</a><a class="btn ghost" href="#exams">كل الامتحانات</a><a class="btn ghost" href="#final">امتحان على جميع المحاضرات</a></div>${progress()}
     </div>
     <div class="sect-label">المحاضرات (${ar(LECS.length)})</div>
     <input class="search" type="search" placeholder="دوّر على كلمة، مثلًا: العرف" value="${esc(query)}" data-search="study">
@@ -275,6 +305,7 @@ function viewLecture(n){
 }
 function viewExams(){
   return hdr('الامتحانات')+`<div class="screen">
+    <a class="type" href="#final"><span class="ic">★</span><span class="t"><b>امتحان على جميع المحاضرات</b><em>${ar(FINAL_LEN)} سؤال · صح وغلط أو اختيارات أو مقالي</em></span></a>
     <div class="sect-label">امتحان لكل محاضرة</div><div class="grid" id="list">${lecRows('exam')}</div>
     <div class="sect-label">مراجعة على المنهج كله</div>
     <a class="btn ghost" href="#quiz">أسئلة عشوائية من كل المحاضرات</a></div>`;
@@ -288,23 +319,51 @@ function viewExamPick(n){
     <div class="lec-nav"><a class="btn ghost" href="#lec/${n}">راجع المحاضرة الأول</a></div>${share}</div>`;
 }
 function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+const EXTRA=[[2, "متى تُعد القاعدة القانونية قاعدة اجتماعية؟ وهل تنظم كل نشاط الإنسان؟", "تنظم العلاقات الاجتماعية كافة وتحكم الفرد من تخلقه جنينًا إلى ما بعد وفاته، لكنها لا تستأثر بكل نشاطه؛ فالعادات والأخلاق والدين تنظم جوانب أخرى.", ["العلاقات الاجتماعية", "من الجنين لما بعد الوفاة", "العادات والأخلاق والدين"]], [4, "ما المقصود بالشخص الاعتباري؟ ومتى يخضع للقانون الخاص؟", "يطلق على الدولة أو هيئاتها ووزاراتها، ويعامل معاملة الشخص الطبيعي في المعاملات الخاصة، فيخضع للقانون الخاص إذا تعاقد مدنيًا أو تجاريًا كشراء عقار أو استئجاره.", ["الدولة وهيئاتها", "يعامل كالشخص الطبيعي", "التعاقد المدني أو التجاري"]], [6, "متى يطبق القانون المدني ومتى يطبق القانون التجاري على التاجر؟", "إذا أجر التاجر شقة ليسكن فيها طبق القانون المدني لأنه شخص عادي، وإذا أجر مقرًا أو مخزنًا لنشاطه التجاري طبق القانون التجاري.", ["السكن: مدني", "النشاط التجاري: تجاري", "سبب التفرقة"]], [6, "ما وظيفة قانون المرافعات المدنية والتجارية؟", "قانون إجرائي ينظم إجراءات التقاضي وترتيب المحاكم وخطوات الدعوى من رفعها حتى صدور الحكم وتنفيذه، وطرق الطعن.", ["قانون إجرائي", "ترتيب المحاكم", "خطوات الدعوى", "الاستئناف والنقض"]], [9, "ما المصادر التفسيرية للقانون؟ وهل هي ملزمة للقاضي؟", "هي التي توضح وتشرح النصوص الغامضة أو العامة، وهي الفقه (آراء وشروح أساتذة القانون) والقضاء (أحكام المحاكم السابقة)، ولا تلزم القاضي بحد ذاتها.", ["توضيح النصوص", "الفقه", "القضاء", "غير ملزمة"]], [11, "ما أدوار العرف بالنسبة للتشريع؟", "مكمل يسد النقص في النصوص، ومعاون يحيل إليه التشريع في بعض المسائل، أما العرف المخالف فلا يصح أن يخالف تشريعًا آمرًا.", ["عرف مكمل", "عرف معاون", "عرف مخالف"]], [13, "ما تعريف الحق كما في الكتاب؟ وما عناصره؟", "سلطة تقررها قاعدة قانونية لشخص معين تخوله الاستئثار بقيمة أو شيء معين في حماية القانون. وعناصره: السلطة، وتقرير القانون لها، وشخص معين، والاستئثار بقيمة أو شيء، وحماية القانون.", ["سلطة يقررها القانون", "لشخص معين", "الاستئثار بقيمة أو شيء", "حماية القانون"]], [14, "اشرح الجانب الإيجابي والجانب السلبي لمبدأ إقليمية القوانين.", "الإيجابي: تسري تشريعات الدولة على كل من في إقليمها من مواطنين وأجانب. السلبي: لا تسري خارج إقليمها حتى على مواطنيها.", ["سيادة الدولة على إقليمها", "الإيجابي", "السلبي", "مثال"]]];
+const FINAL_LEN=50;
+const pools={};
+function pool(t){
+  if(!pools[t]){
+    const out=[];
+    LECS.forEach((l,i)=>EXAMS[l.id][t].forEach(q=>out.push({lec:i+1,q})));
+    if(t==='essay')EXTRA.forEach(x=>out.push({lec:x[0],q:x.slice(1)}));
+    pools[t]=out;
+  }
+  return pools[t];
+}
+function pickFinal(t){
+  const by=LECS.map((l,i)=>shuffle(pool(t).map((x,k)=>k).filter(k=>pool(t)[k].lec===i+1)));
+  const ids=[];
+  while(ids.length<FINAL_LEN&&by.some(a=>a.length))
+    shuffle(by.filter(a=>a.length)).forEach(a=>{if(ids.length<FINAL_LEN)ids.push(a.pop());});
+  return shuffle(ids);
+}
+const qsOf=(n,t)=>n?EXAMS[byNo(n).id][t]:session(n,t).ids.map(k=>pool(t)[k].q);
+const fromLec=(n,t,i)=>n?'':`<div class="note">المحاضرة ${ar(pool(t)[session(n,t).ids[i]].lec)}</div>`;
+function viewFinalPick(){
+  return hdr('امتحان على جميع المحاضرات')+`<div class="screen narrow">${back('#exams','كل الامتحانات')}
+    <div class="lec-head"><h2>امتحان على جميع المحاضرات</h2><div class="meta">${ar(FINAL_LEN)} سؤال من كل المحاضرات · اختار شكل الأسئلة</div></div>
+    ${Object.keys(TYPES).map(t=>`<a class="type ${t}" href="#final/${t}"><span class="ic">${TYPES[t].ic}</span><span class="t"><b>${TYPES[t].name}</b><em>${ar(FINAL_LEN)} سؤال · ${TYPES[t].hint}</em></span>${mem.best['0'+t]!==undefined?`<span class="badge">أعلى درجة ${ar(mem.best['0'+t])}٪</span>`:''}</a>`).join('')}
+    <p class="note">لو خرجت هتلاقي إجاباتك محفوظة. بعد التصحيح، «امتحن تاني» بيجيب مجموعة أسئلة جديدة.</p></div>`;
+}
 function session(n,t){
-  const key=n+t, len=EXAMS[byNo(n).id][t].length;
+  const key=n+t, len=n?EXAMS[byNo(n).id][t].length:FINAL_LEN;
   let s=mem.exam[key];
   if(!s||s.len!==len){
     s=mem.exam[key]={len:len,ans:{},done:false,shown:{},ticks:{}};
-    if(t==='mcq')s.order=EXAMS[byNo(n).id][t].map(q=>shuffle(q[1].map((x,i)=>i)));
+    if(!n)s.ids=pickFinal(t);
+    if(t==='mcq')s.order=qsOf(n,t).map(q=>shuffle(q[1].map((x,i)=>i)));
     save();
   }
   return s;
 }
 function viewExam(n,t){
-  const l=byNo(n), qs=EXAMS[l.id][t], s=session(n,t);
-  const head=hdr(`امتحان ${ar(n)} · ${TYPES[t].name}`,l.title)+`<div class="screen narrow">${back('#exam/'+n,'تغيير نوع الأسئلة')}`;
+  const l=n?byNo(n):null, s=session(n,t), qs=qsOf(n,t);
+  const head=hdr(n?`امتحان ${ar(n)} · ${TYPES[t].name}`:`الامتحان الشامل · ${TYPES[t].name}`,n?l.title:'امتحان على جميع المحاضرات')+`<div class="screen narrow">${back(n?'#exam/'+n:'#final','تغيير نوع الأسئلة')}`;
   if(t==='essay'){
     const items=qs.map((q,i)=>{
       const [question,model,points]=q, open=s.shown[i];
-      return `<div class="item"><p class="q">${ar(i+1)}. ${question}</p>
+      return `<div class="item">${fromLec(n,t,i)}<p class="q">${ar(i+1)}. ${question}</p>
         <textarea data-essay="${i}" placeholder="اكتب إجابتك هنا">${esc(s.ans[i]||'')}</textarea>
         ${open?`<div class="ans"><b>الإجابة النموذجية</b><br>${model}</div><div class="why">علّم على النقط اللي كتبتها:</div>
           ${points.map((p,j)=>`<label class="check"><input type="checkbox" data-tick="${i}-${j}" ${s.ticks[i+'-'+j]?'checked':''}><span>${p}</span></label>`).join('')}`
@@ -323,23 +382,23 @@ function viewExam(n,t){
       return `<button class="opt ${c}" data-q="${i}" data-v="${o.v}" aria-pressed="${s.ans[i]===o.v}" ${s.done?'disabled':''}>${o.label}</button>`;
     }).join('');
     const good=s.ans[i]===right;
-    return `<div class="item" id="q${i}"><p class="q">${ar(i+1)}. ${q[0]}</p><div class="opts ${t==='tf'?'two':''}">${btns}</div>
+    return `<div class="item" id="q${i}">${fromLec(n,t,i)}<p class="q">${ar(i+1)}. ${q[0]}</p><div class="opts ${t==='tf'?'two':''}">${btns}</div>
       ${s.done?`<div class="why ${good?'good':'bad'}"><b>${good?'إجابتك صح ✓':'إجابتك غلط ✕'}</b> — ${why}</div>`:''}</div>`;
   }).join('');
   let result='';
   if(s.done){
     const ok=score(n,t), pct=Math.round(ok/qs.length*100);
-    result=`<div class="score" id="result"><div class="ring" data-p="${pct}"><div class="big">${ar(pct)}٪</div></div><div class="sub">${ar(ok)} صح من ${ar(qs.length)} · ${pct>=85?'ممتاز':pct>=60?'كويس، راجع الغلطات':'راجع المحاضرة وحاول تاني'}</div></div>`;
+    result=`<div class="score" id="result"><div class="ring" data-p="${pct}"><div class="big">${ar(pct)}٪</div></div><div class="sub">${ar(ok)} صح من ${ar(qs.length)} · ${pct>=85?'ممتاز':pct>=60?'كويس، راجع الغلطات':(n?'راجع المحاضرة وحاول تاني':'راجع المحاضرات وحاول تاني')}</div></div>`;
   }
   return head+result+(s.done?'<div class="sect-label">التصحيح</div>':`<div class="exbar"><span id="count">${countLine(n,t)}</span><div class="bar"><i id="pbar" style="width:${Object.keys(s.ans).length/s.len*100}%"></i></div></div>`)+items+
-    (s.done?`<div class="lec-nav"><button class="btn primary" data-reset="1">امتحن تاني</button><a class="btn ghost" href="#lec/${n}">راجع المحاضرة</a></div>`
+    (s.done?`<div class="lec-nav"><button class="btn primary" data-reset="1">امتحن تاني</button><a class="btn ghost" href="${n?'#lec/'+n:'#home'}">راجع ${n?'المحاضرة':'المحاضرات'}</a></div>`
       :`<button class="btn primary full" data-submit="1">صحّح الامتحان</button><p class="warn" id="warn"></p>`)+footer(n)+`</div>`;
 }
-const footer=n=>`<div class="lec-nav">${n<LECS.length?`<a class="btn ghost" href="#exam/${n+1}">الامتحان اللي بعده (${ar(n+1)}) ‹</a>`:`<a class="btn ghost" href="#exams">كل الامتحانات</a>`}</div>`;
-function score(n,t){const s=session(n,t);return EXAMS[byNo(n).id][t].filter((q,i)=>s.ans[i]===(t==='tf'?(q[1]?1:0):0)).length;}
+const footer=n=>!n?`<div class="lec-nav"><a class="btn ghost" href="#exams">كل الامتحانات</a></div>`:`<div class="lec-nav">${n<LECS.length?`<a class="btn ghost" href="#exam/${n+1}">الامتحان اللي بعده (${ar(n+1)}) ‹</a>`:`<a class="btn ghost" href="#exams">كل الامتحانات</a>`}</div>`;
+function score(n,t){const s=session(n,t);return qsOf(n,t).filter((q,i)=>s.ans[i]===(t==='tf'?(q[1]?1:0):0)).length;}
 const countLine=(n,t)=>`جاوبت ${ar(Object.keys(session(n,t).ans).length)} من ${ar(session(n,t).len)}. النتيجة بتظهر بعد التصحيح.`;
 function essayLine(n){
-  const s=session(n,'essay'), total=EXAMS[byNo(n).id].essay.reduce((a,q)=>a+q[2].length,0);
+  const s=session(n,'essay'), total=qsOf(n,'essay').reduce((a,q)=>a+q[2].length,0);
   const got=Object.values(s.ticks).filter(Boolean).length;
   return Object.keys(s.shown).length?`تقييمك لنفسك: ${ar(got)} نقطة من ${ar(total)}`:'';
 }
@@ -382,6 +441,7 @@ function route(){
   const n=+p[1], valid=Number.isInteger(n)&&n>=1&&n<=LECS.length;
   if(p[0]==='lec'&&valid)return{s:'lec',n};
   if(p[0]==='exam'&&valid)return TYPES[p[2]]&&Object.prototype.hasOwnProperty.call(TYPES,p[2])?{s:'exam',n,t:p[2]}:{s:'pick',n};
+  if(p[0]==='final')return Object.prototype.hasOwnProperty.call(TYPES,p[1])?{s:'exam',n:0,t:p[1]}:{s:'final'};
   if(p[0]==='exams')return{s:'exams'};
   if(p[0]==='quiz')return{s:'quiz'};
   if(p[0]==='cards')return{s:'cards',n:valid?n:0,weak:p[1]==='weak'};
@@ -406,7 +466,7 @@ function effects(keep){
   }
 }
 function confetti(){
-  const c=['#4f3ff0','#d6409f','#ff6b5e','#19c2a6','#ffc53d'];
+  const c=['#4f3ff0','#d6409f','#ff6b5e','#8c2f39','#ffc53d'];
   for(let i=0;i<70;i++){const p=document.createElement('i');p.className='confetti';
     p.style.cssText=`left:${Math.random()*100}%;background:${c[i%c.length]};--x:${Math.random()*160-80}px;animation-duration:${2+Math.random()*1.8}s;animation-delay:${Math.random()*.5}s`;
     document.body.appendChild(p);setTimeout(()=>p.remove(),4600);}
@@ -414,8 +474,8 @@ function confetti(){
 function render(keep){
   const r=route(), y=window.scrollY;
   app.classList.toggle('still',!!keep);
-  app.innerHTML=r.s==='lec'?viewLecture(r.n):r.s==='pick'?viewExamPick(r.n):r.s==='exam'?viewExam(r.n,r.t):r.s==='exams'?viewExams():r.s==='quiz'?viewQuiz():r.s==='cards'?viewCards(r.n,r.weak):viewHome();
-  const on={lec:'home',home:'home',exams:'exams',pick:'exams',exam:'exams',quiz:'exams',cards:'cards'}[r.s];
+  app.innerHTML=r.s==='lec'?viewLecture(r.n):r.s==='pick'?viewExamPick(r.n):r.s==='exam'?viewExam(r.n,r.t):r.s==='final'?viewFinalPick():r.s==='exams'?viewExams():r.s==='quiz'?viewQuiz():r.s==='cards'?viewCards(r.n,r.weak):viewHome();
+  const on={lec:'home',home:'home',exams:'exams',pick:'exams',exam:'exams',final:'exams',quiz:'exams',cards:'cards'}[r.s];
   const t=$('.tabs'); if(t)t.remove();
   const T=(id,label)=>`<a class="tab ${on===id?'on':''}" href="#${id}">${ICONS[id]}<span>${label}</span></a>`;
   document.body.insertAdjacentHTML('beforeend',`<nav class="tabs">${T('home','المحاضرات')}${T('exams','الامتحانات')}${T('cards','كاردز')}</nav>`);
@@ -432,13 +492,14 @@ document.addEventListener('change',e=>{
   const d=e.target.dataset;
   if(d.tick){const n=route().n;session(n,'essay').ticks[d.tick]=e.target.checked;
     const s=session(n,'essay');
-    const total=EXAMS[byNo(n).id].essay.reduce((a,q)=>a+q[2].length,0);
+    const total=qsOf(n,'essay').reduce((a,q)=>a+q[2].length,0);
     mem.best[n+'essay']=Math.max(mem.best[n+'essay']||0,Math.round(Object.values(s.ticks).filter(Boolean).length/total*100));
     save();$('#essayScore').textContent=essayLine(n);}
 });
 document.addEventListener('click',e=>{
   const el=e.target.closest('button'); if(!el)return;
   const d=el.dataset, r=route();
+  if(d.wa){const u='https://wa.me/'+atob('MjAxMDQwOTI3NDY2');if(!window.open(u,'_blank'))location.href=u;return;}
   if(d.themeBtn){const t=isDark()?'light':'dark';document.documentElement.dataset.theme=t;try{localStorage.setItem('law-theme',t)}catch(x){}el.textContent=t==='dark'?'☀️':'🌙';return;}
   if(d.jump){const x=document.getElementById(d.jump);x.classList.remove('reveal');x.scrollIntoView({behavior:calm()?'auto':'smooth',block:'start'});return;}
   if(d.q!==undefined){const s=session(r.n,r.t);if(s.done)return;s.ans[d.q]=+d.v;save();
@@ -462,6 +523,15 @@ document.addEventListener('click',e=>{
     save();quiz.pos++;quiz.reveal=false;render();}
 });
 render();
+// touch ripple + scroll entrance
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&document.body.animate){
+  addEventListener('pointerdown',e=>{const d=document.createElement('span');d.className='ripple';d.style.left=e.clientX+'px';d.style.top=e.clientY+'px';document.body.appendChild(d);
+    d.animate([{transform:'scale(1)',opacity:1},{transform:'scale(4.5)',opacity:0}],420).onfinish=()=>d.remove();},{passive:true});
+  const seen=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;seen.unobserve(e.target);
+    e.target.animate([{opacity:0,transform:'translateY(24px) scale(.97)'},{opacity:1,transform:'none'}],{duration:450,easing:'cubic-bezier(.2,.8,.2,1)'});}));
+  const watch=()=>{if(!app.classList.contains('still'))document.querySelectorAll('.item,.type,.contact,.exam-cta,.score').forEach(x=>seen.observe(x));};
+  new MutationObserver(watch).observe(document.getElementById('view'),{childList:true});watch();
+}
 </script>
 </body>
 </html>
